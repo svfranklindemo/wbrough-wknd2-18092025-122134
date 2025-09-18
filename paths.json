@@ -1,16 +1,16 @@
 {
   "mappings": [
-    "/content/wknd-universal/language-masters/en:/",
-    "/content/wknd-universal/language-masters/en/:/",
-    "/content/wknd-universal/language-masters/en/:/en/",
-    "/content/wknd-universal/configuration:/.helix/config.json",
-    "/content/wknd-universal/metadata:/metadata.json",
-    "/content/wknd-universal/redirects:/redirects.json",
-    "/content/wknd-universal/placeholders:/placeholders.json",
-    "/content/wknd-universal.resource/language-masters/en/query-index.json:/en/query-index.json"
+    "/content/wbrough-wbrough-2025-9-18-13-21-28/language-masters/en:/",
+    "/content/wbrough-wbrough-2025-9-18-13-21-28/language-masters/en/:/",
+    "/content/wbrough-wbrough-2025-9-18-13-21-28/language-masters/en/:/en/",
+    "/content/wbrough-wbrough-2025-9-18-13-21-28/configuration:/.helix/config.json",
+    "/content/wbrough-wbrough-2025-9-18-13-21-28/metadata:/metadata.json",
+    "/content/wbrough-wbrough-2025-9-18-13-21-28/redirects:/redirects.json",
+    "/content/wbrough-wbrough-2025-9-18-13-21-28/placeholders:/placeholders.json",
+    "/content/wbrough-wbrough-2025-9-18-13-21-28.resource/language-masters/en/query-index.json:/en/query-index.json"
   ],
   "includes": [
-    "/content/wknd-universal/",
-    "/content/dam/wknd-universal/"
+    "/content/wbrough-wbrough-2025-9-18-13-21-28/",
+    "/content/dam/wbrough-wbrough-2025-9-18-13-21-28/"
   ]
 }
